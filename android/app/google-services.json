@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "463975361341",
+    "project_id": "nxtk-app",
+    "storage_bucket": "nxtk-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463975361341:android:4250ecc2e687401e1ab354",
+        "android_client_info": {
+          "package_name": "com.example.simple_counter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0y1oUAT2jE8pK-erxcGQ3mYqyPscLTsc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
